@@ -6,5 +6,5 @@
 
 
 
-중첩 함수를 함수 밖에서도 호출할 수 있는 방법이 있음.
-First-class function, closure
+> ## 중첩 함수를 함수 밖에서도 호출할 수 있는 방법이 있음.
++ First-class function, closure
